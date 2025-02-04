@@ -505,3 +505,4 @@
 2025-01-28 16:26:24 update version
 2025-09-06 05:50:12 restructure project
 2025-06-13 07:21:37 fix build error
+2025-02-04 02:21:45 better error handling
