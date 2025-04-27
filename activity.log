@@ -412,3 +412,4 @@
 2025-05-09 15:38:34 enhance logging
 2025-05-17 22:09:29 add helper function
 2025-05-12 09:01:37 cleanup code
+2025-04-27 05:48:50 better error handling
